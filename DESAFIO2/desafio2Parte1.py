@@ -210,7 +210,7 @@ def exibir_classificacao():
             listaIndicadores[i]["SG"], listaIndicadores[i]["GP"]
         ))
 
-    # Ordenação estável: alfabética primeiro, critérios numéricos depois.
+    
     ranking.sort(key=lambda equipe: listaNomeEquipes[equipe[0]].lower())
     ranking.sort(
         key=lambda equipe: (equipe[1], equipe[2], equipe[3], equipe[4]),
